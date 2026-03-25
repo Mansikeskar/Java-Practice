@@ -1,0 +1,19 @@
+package com.linkcode.Inheritance;
+
+public class Battery {
+	
+	private int Capacity;
+	private String type;
+	private double Voltage;
+	public Battery(int capacity, String type, double voltage) {
+		super();
+		Capacity = capacity;
+		this.type = type;
+		Voltage = voltage;
+	}
+	
+	
+		
+	}
+
+}

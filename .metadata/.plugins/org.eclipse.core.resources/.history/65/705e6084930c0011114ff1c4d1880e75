@@ -1,0 +1,49 @@
+package com.linkcode.encapsulation;
+
+public class Customer {
+	
+	private static final String Password = null;
+	private int accno;
+	String name;
+	long mobile;
+	String addr;
+	private double bankbalance;
+	private String pass;
+	public Customer(int accno, String name, long mobile, String addr, double bankbalance, String pass) {
+		super();
+		this.accno = accno;
+		this.name = name;
+		this.mobile = mobile;
+		this.addr = addr;
+		this.bankbalance = bankbalance;
+		this.pass = pass;
+	}
+	public int getAccno() {
+		return this.accno;
+	}
+	public void setAccno(int accno) {
+		this.accno = accno;
+	}
+	public double getBankbalance() {
+		return this.bankbalance;
+	}
+	public void setBankbalance(double bankbalance) {
+		this.bankbalance+=bankbalance;
+	}
+	
+	
+	
+
+
+
+public void displayInfo(){
+	System.out.println("Account no    :"+accno);
+	System.out.println("Name     :"+name);
+	System.out.println("Mobile     :"+mobile);
+	System.out.println("Address      "+addr);
+	System.out.println("bankBalance     "+bankbalance);
+}
+
+public void 
+}
+

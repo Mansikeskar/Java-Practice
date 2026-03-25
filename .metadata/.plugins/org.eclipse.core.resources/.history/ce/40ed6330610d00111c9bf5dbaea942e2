@@ -1,0 +1,22 @@
+package com.linkcode.Composition;
+
+public class Book {
+	
+	private String title;
+    private double price;
+    private Author author;   // HAS-A relationship
+
+    // Author object created inside constructor
+    public Book(String title, double price, String name, String email) {
+        this.title = title;
+        this.price = price;
+        this.author = new Author(name, email);   // Composition
+    }
+
+    public void displayBook() {
+        System.out.println("Book Title: " + title);
+        System.out.println("Book Price: " + price);
+        author.displayAuthor();
+    }
+
+}
